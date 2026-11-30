@@ -71,14 +71,19 @@ export function AccessGate({ children }: { children: ReactNode }) {
     setChecking(true);
     const verifyAccess = async () => {
       try {
-        const [accessResult, adminResult] = await Promise.all([
+        const [accessResult, adminResult, appAdminResult] = await Promise.all([
           appSupabase.rpc("is_app_authorized"),
           appSupabase.rpc("is_admin"),
+          appSupabase.rpc("is_app_admin"),
         ]);
         if (!active) return;
         const canEnter = accessResult.data === true && !accessResult.error;
         setAuthorized(canEnter);
-        setAdmin(adminResult.data === true && !adminResult.error);
+        // Support both admin RPC names used by the app's database migrations.
+        setAdmin(
+          (adminResult.data === true && !adminResult.error) ||
+          (appAdminResult.data === true && !appAdminResult.error),
+        );
         if (!canEnter) {
           setPanelOpen(false);
           if (!firstCheck) {
@@ -228,7 +233,7 @@ export function AccessGate({ children }: { children: ReactNode }) {
 
   return <>
     {children}
-    <div style={{ position: "fixed", top: 12, right: 12, left: 12, zIndex: 50, display: "flex", justifyContent: "flex-end", alignItems: "center", gap: 8, flexWrap: "wrap", pointerEvents: "none" }}>
+    <div style={{ position: "fixed", top: 12, right: 12, left: 12, zIndex: 2147483647, display: "flex", justifyContent: "flex-end", alignItems: "center", gap: 8, flexWrap: "wrap", pointerEvents: "none" }}>
       <span style={{ ...smallButtonStyle, maxWidth: "min(48vw, 320px)", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", pointerEvents: "auto" }} title={session.user.email ?? "Conta activa"}>{session.user.email ?? "Conta activa"}</span>
       {admin && <button style={{ ...smallButtonStyle, pointerEvents: "auto" }} onClick={() => setPanelOpen((open) => !open)}>{panelOpen ? "Fechar gestão" : "Gestão da aplicação"}</button>}
       <button style={{ ...smallButtonStyle, pointerEvents: "auto" }} onClick={() => void appSupabase.auth.signOut()}>Sair / trocar conta</button>
