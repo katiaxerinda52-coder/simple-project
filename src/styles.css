@@ -15,3 +15,76 @@
 .hero-cake-three{width:51%;height:245px;transform:rotate(2deg)}
 .hero-cake-photo figcaption{position:absolute;left:10px;bottom:10px;padding:6px 9px;border-radius:4px;background:#32172de8;color:#fff8ee;font-size:8px;letter-spacing:1.5px;font-weight:700}
 @media(max-width:640px){.hero-art{height:210px;gap:9px;margin:5px 0 0}.hero-cake-two{height:160px;width:46%}.hero-cake-three{height:190px;width:52%}.hero-cake-photo{border-width:4px;border-radius:9px}.hero-cake-photo figcaption{font-size:7px;left:7px;bottom:7px;padding:5px 6px}}
+
+
+/* Restore the green-and-orange visual identity across the authenticated calculator. */
+:root{color:#173f32;background:#f5f8f5}
+body,.app-shell{background:#f5f8f5;color:#173f32}
+.topbar{background:#fff;border-bottom-color:#dce7e1}
+.brand{color:#173f32}.brand-mark{background:#123e31;color:#fff;border-radius:14px}
+.brand strong i,.footer-brand i{color:#e99043}
+.brand small{color:#73867d}
+.topbar-right{color:#557367}.status-dot{background:#e99043}.topbar-divider{background:#dce7e1}.topbar-version{color:#b66d2e}
+.hero-copy .eyebrow,.section-kicker{color:#32654f}
+.hero h1,.section-heading h2,.calculator-card h3,.results-heading h3{color:#173f32}
+.hero h1 em{color:#e99043}
+.hero-copy>p,.section-heading p{color:#6c8178}
+.hero-note{color:#315b49}.hero-note-icon{background:#e6efe9;color:#32654f}
+.hero-art{filter:none}
+.hero-cake-photo{border-color:#fff;box-shadow:0 18px 34px #123e311a}
+.hero-cake-photo figcaption{background:#123e31e8;color:#fff}
+.art-orbit{border-color:#d8e6de}.orbit-two{border-color:#c6d9cf}.cake-plate{background:#e99043}
+.workspace{color:#173f32}
+.step-indicator{color:#32654f}.step-indicator div{background:#d8e6de}.step-muted{color:#b2c3ba}
+.mode-card{border-color:#dce7e1;background:#fff;color:#173f32}
+.mode-card.selected{border-color:#32654f;background:#edf5f0;box-shadow:0 0 0 3px #32654f0b}
+.mode-icon{background:#e5efe9;color:#32654f}
+.mode-text small{color:#71857b}
+.mode-check{border-color:#d1e0d8}.selected .mode-check{background:#32654f;border-color:#32654f}
+.calculator-card,.results-card{background:#fff;border-color:#dce7e1;box-shadow:0 8px 25px #123e3108}
+.required-label{color:#75877f}
+.field-block{border-top-color:#e6eee9}
+.field-block>label,.floors-title>label{color:#32654f}
+.field-block>label span,.floors-title>label span{color:#173f32}
+.dough-option{border-color:#dce7e1;background:#fff}
+.dough-option.active{border-color:#32654f;background:#edf5f0}
+.dough-option strong{color:#173f32}.dough-option small{color:#75877f}
+.radio-dot{border-color:#bdcfc5}.active .radio-dot{border-color:#32654f}.radio-dot span{background:#32654f}
+.input-group>span,.floor-select>small{color:#75877f}
+.select-wrap{border-color:#dce7e1;background:#fff;color:#32654f}
+.select-wrap select{color:#173f32}.select-wrap svg{color:#32654f}
+.dimension-hint{color:#75877f}.floor-count{color:#b66d2e}
+.floor-row{border-color:#e6eee9}.floor-number{color:#e99043}.floor-row>strong{color:#173f32}
+.remove-floor{background:#f0f5f2;color:#32654f}
+.add-floor{color:#32654f}
+.calculator-actions{border-top-color:#e6eee9}.privacy-note{color:#75877f}
+.calculate-button{background:#e99043;color:#173f32;box-shadow:0 4px 10px #e990431e}
+.calculate-button:hover{background:#d97e32}
+.print-button{border-color:#dce7e1;background:#fff;color:#32654f}
+.results-summary{background:#edf5f0;border-color:#dce7e1}
+.results-summary small{color:#75877f}.results-summary strong{color:#173f32}.results-summary .pending-text{color:#b66d2e}
+.result-tabs{border-bottom-color:#dce7e1}
+.result-tabs button{color:#75877f}.result-tabs button.active{border-color:#e99043;color:#32654f}
+.pending-icon{background:#e5efe9;color:#32654f}.pending-panel h4{color:#173f32}
+.pending-panel p{color:#75877f}.pending-panel p strong{color:#32654f}
+.pending-tag{background:#fff1e4;color:#b66d2e}
+.footer{border-top-color:#dce7e1;background:#edf5f0;color:#75877f}
+.footer-brand{color:#173f32}
+.recipe-results{color:#173f32}.calculation-note{border-color:#dce7e1;background:#edf5f0}
+.calculation-note strong{color:#173f32}.calculation-note span{color:#75877f}
+.ingredient-list,.distribution-result{border-color:#dce7e1}
+.ingredient-line,.distribution-line{border-bottom-color:#e6eee9}
+.ingredient-line strong,.distribution-line strong{color:#173f32}
+.ingredient-line small,.distribution-line small{color:#75877f}
+.ingredient-line b,.distribution-line b{color:#32654f}
+.method-caveat{color:#75877f}
+.distribution-total{background:#edf5f0;color:#557367}.distribution-total strong{color:#32654f}
+.method-step{border-bottom-color:#e6eee9}.method-step>span{color:#e99043}.method-step strong{color:#173f32}
+.method-step p,.recipe-notes p{color:#75877f}
+.warning-note{background:#fff1e4;color:#b66d2e}
+.recipe-notes{background:#edf5f0}.recipe-notes>strong{color:#32654f}
+.ingredient-section-title{color:#173f32}.component-ingredient-group>strong{color:#557367}
+.pan-ingredient-table{border-color:#dce7e1}.pan-ingredient-row{border-bottom-color:#e6eee9}
+.pan-ingredient-row>span{color:#557367}.pan-ingredient-row>b{color:#32654f}
+.pan-ingredient-header{background:#edf5f0;color:#557367}
+@media(max-width:640px){.topbar{background:#fff}}
