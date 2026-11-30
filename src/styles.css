@@ -88,3 +88,52 @@ body,.app-shell{background:#f5f8f5;color:#173f32}
 .pan-ingredient-row>span{color:#557367}.pan-ingredient-row>b{color:#32654f}
 .pan-ingredient-header{background:#edf5f0;color:#557367}
 @media(max-width:640px){.topbar{background:#fff}}
+
+
+/* Approved Massas de Noiva Pro landing layout — applied to the real authenticated route. */
+.landing-topbar{height:88px;padding:0 max(calc((100vw - 1160px)/2),38px);background:#fff;border-bottom:1px solid #e4ebe7}
+.landing-brand{gap:14px;color:#153f32}
+.landing-brand .brand-mark{width:62px;height:62px;border-radius:19px;background:#123e31;color:#fff;display:grid;place-items:center}
+.brand-monogram{font-family:'Playfair Display',serif;font-size:39px;line-height:1;color:#fff}
+.landing-brand strong{font-family:'DM Sans',sans-serif;font-size:21px;font-weight:800;letter-spacing:-.6px;color:#153f32}
+.landing-brand small{font-size:11px;letter-spacing:2.4px;font-weight:700;color:#71847b;margin-top:6px}
+.landing-menu{width:58px;height:58px;border:1px solid #d9e5df;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;background:#fff}
+.landing-menu span{width:17px;height:2px;border-radius:2px;background:#287653}
+.landing-hero{min-height:610px;width:100%;display:flex;align-items:center;padding:80px max(calc((100vw - 1160px)/2),38px);position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(13,54,40,.97) 0%,rgba(13,54,40,.91) 48%,rgba(13,54,40,.75) 100%),url('https://images.squarespace-cdn.com/content/v1/63842cad3e5d2745881b4390/2d8fbc69-e687-465f-a5d7-b900686f103e/image2.jpg?format=2500w') center 45%/cover no-repeat}
+.landing-hero-content{width:min(760px,100%);position:relative;z-index:1}
+.landing-eyebrow{font-size:13px;line-height:1.5;letter-spacing:3px;font-weight:800;color:#c2d8c9;margin-bottom:32px}
+.landing-hero h1{font-family:'Playfair Display',serif;font-size:clamp(52px,7vw,82px);font-weight:600;line-height:1.04;letter-spacing:-2px;color:#fff;margin:0 0 28px}
+.landing-hero h1 em{font-style:normal;color:#f09a50}
+.landing-hero-content>p{max-width:680px;font-size:22px;line-height:1.65;color:#e1ece5;margin:0}
+.landing-actions{display:flex;flex-wrap:wrap;gap:18px;margin-top:48px}
+.landing-primary,.landing-secondary{min-height:64px;padding:0 30px;border-radius:16px;display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font:800 16px 'DM Sans',sans-serif;transition:transform .18s,box-shadow .18s}
+.landing-primary{background:#ed9146;color:#173f32;box-shadow:0 10px 24px #0002}
+.landing-secondary{background:#fff;color:#173f32}
+.landing-primary:hover,.landing-secondary:hover{transform:translateY(-2px);box-shadow:0 12px 25px #0003}
+.landing-intro{max-width:1160px;margin:0 auto;padding:54px 0 40px}
+.landing-intro-kicker{display:block;color:#32654f;font-size:13px;letter-spacing:3px;font-weight:800;margin-bottom:18px}
+.landing-intro h2{font-family:'Playfair Display',serif;font-size:clamp(38px,5vw,54px);line-height:1.08;letter-spacing:-1px;color:#153f32;margin:0 0 15px}
+.landing-intro p{max-width:760px;font-size:19px;line-height:1.65;color:#71847b;margin:0}
+.workspace{scroll-margin-top:25px}
+.workspace .section-heading{padding-top:20px}
+@media(max-width:900px){.landing-intro{margin-left:28px;margin-right:28px}.landing-hero{padding-left:38px;padding-right:38px;min-height:560px}}
+@media(max-width:640px){
+ .landing-topbar{height:88px;padding:0 27px}
+ .landing-brand{gap:13px}
+ .landing-brand .brand-mark{width:62px;height:62px}
+ .landing-brand strong{font-size:18px}
+ .landing-brand small{font-size:10px;letter-spacing:2px}
+ .landing-menu{width:58px;height:58px}
+ .landing-hero{min-height:714px;padding:78px 28px 64px;background-position:58% center}
+ .landing-eyebrow{font-size:11px;letter-spacing:2.5px;margin-bottom:34px}
+ .landing-hero h1{font-size:clamp(48px,11vw,64px);line-height:1.06;letter-spacing:-1.5px;margin-bottom:28px}
+ .landing-hero-content>p{font-size:18px;line-height:1.72}
+ .landing-actions{margin-top:48px;gap:14px}
+ .landing-primary,.landing-secondary{min-height:64px;padding:0 20px;border-radius:16px;font-size:15px}
+ .landing-intro{margin:0;padding:22px 27px 34px}
+ .landing-intro-kicker{font-size:12px;letter-spacing:2.5px;margin-bottom:18px}
+ .landing-intro h2{font-size:40px;line-height:1.1;margin-bottom:14px}
+ .landing-intro p{font-size:17px;line-height:1.65}
+ .desktop-break{display:none}
+ .workspace{margin-left:16px;margin-right:16px}
+}
