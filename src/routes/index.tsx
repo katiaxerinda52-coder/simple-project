@@ -104,7 +104,7 @@ function Index() {
           <p>Organiza as tuas receitas, calcula quantidades para diferentes formas e alturas, controla custos e trabalha com mais segurança em cada encomenda.</p>
           <div className="landing-actions">
             <a className="landing-primary" href="#calculadora">Abrir calculadora <ArrowRight size={17} /></a>
-            <a className="landing-secondary" href="#explorar">Explorar receitas</a>
+            <a className="landing-secondary" href="#calculadora">Explorar receitas</a>
           </div>
         </div>
       </section>
