@@ -89,34 +89,33 @@ function Index() {
 
   return (
     <main className="app-shell">
-      <header className="topbar">
-        <a className="brand" href="/" aria-label="Massas de Noiva Pro início">
-          <span className="brand-mark"><CakeSlice size={22} strokeWidth={1.7} /></span>
-          <span><strong>massas de noiva <i>pro</i></strong><small>PRECISÃO EM CADA ANDAR</small></span>
+      <header className="topbar landing-topbar">
+        <a className="brand landing-brand" href="/" aria-label="Massas de Noiva Pro início">
+          <span className="brand-mark"><span className="brand-monogram">N</span></span>
+          <span><strong>Massas de Noiva Pro</strong><small>PRECISÃO PARA CONFEITEIRAS</small></span>
         </a>
-        <div className="topbar-right"><span className="status-dot" /> FERRAMENTA PROFISSIONAL <span className="topbar-divider" /> <span className="topbar-version">V 1.0</span></div>
+        <a className="landing-menu" href="#calculadora" aria-label="Ir para a calculadora"><span></span><span></span><span></span></a>
       </header>
 
-      <section className="hero">
-        <div className="hero-copy">
-          <div className="eyebrow"><Sparkles size={13} /> A SUA CONFEITARIA, COM MAIS PRECISÃO</div>
-          <h1>O segredo de um bolo perfeito começa <em>na medida certa.</em></h1>
-          <p>Calcule a quantidade de massa e organize os ingredientes para produzir bolos de noiva com confiança.</p>
-          <div className="hero-note"><span className="hero-note-icon"><Check size={14} /></span> Cálculos pensados para a realidade da confeitaria profissional</div>
-        </div>
-        <div className="hero-art" aria-label="Bolos de casamento decorados com ganache branca">
-          <figure className="hero-cake-photo hero-cake-two">
-            <img src="https://cdn.shopify.com/s/files/1/0512/8378/7930/products/photo1675831878-2_1200x1200.jpg?v=1675860924" alt="Bolo de casamento de dois andares com ganache branca e flores delicadas" />
-            <figcaption>DOIS ANDARES</figcaption>
-          </figure>
-          <figure className="hero-cake-photo hero-cake-three">
-            <img src="https://images.squarespace-cdn.com/content/v1/63842cad3e5d2745881b4390/2d8fbc69-e687-465f-a5d7-b900686f103e/image2.jpg?format=2500w" alt="Bolo de casamento de três andares com ganache branca e flores elegantes" />
-            <figcaption>TRÊS ANDARES</figcaption>
-          </figure>
+      <section className="landing-hero">
+        <div className="landing-hero-content">
+          <div className="landing-eyebrow">FERRAMENTAS PROFISSIONAIS PARA CONFEITEIRAS</div>
+          <h1>Mais precisão.<br /><em>Mais confiança.</em></h1>
+          <p>Organiza as tuas receitas, calcula quantidades para diferentes formas e alturas, controla custos e trabalha com mais segurança em cada encomenda.</p>
+          <div className="landing-actions">
+            <a className="landing-primary" href="#calculadora">Abrir calculadora <ArrowRight size={17} /></a>
+            <a className="landing-secondary" href="#calculadora">Explorar receitas</a>
+          </div>
         </div>
       </section>
 
-      <section className="workspace">
+      <section className="landing-intro" id="explorar">
+        <span className="landing-intro-kicker">O TEU ESPAÇO DE TRABALHO</span>
+        <h2>Bem-vinda à tua cozinha<br className="desktop-break" /> profissional.</h2>
+        <p>Um espaço simples para transformar experiência, receitas testadas e bons cálculos em resultados consistentes.</p>
+      </section>
+
+      <section className="workspace" id="calculadora">
         <div className="section-heading">
           <div><span className="section-kicker">CALCULADORA</span><h2>O que vamos preparar hoje?</h2><p>Escolha o formato do bolo para começar.</p></div>
           <div className="step-indicator"><span>01</span><div /><span className="step-muted">02</span><div /><span className="step-muted">03</span></div>
